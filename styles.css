@@ -45,3 +45,10 @@
  .contact-actions{align-items:stretch;flex-direction:column}
 }
 @media(prefers-reduced-motion:reduce){.hero:before,.hero:after{animation:none}html{scroll-behavior:auto}.reveal{transition:none}}
+
+/* Portrait visibility fix */
+.portrait{isolation:isolate;z-index:2;min-height:360px}
+.portrait img{display:block!important;visibility:visible!important;opacity:1!important;z-index:1;mask-image:none!important;-webkit-mask-image:none!important;object-fit:cover;object-position:center 18%;background:#151a25}
+.portrait .halo{z-index:0}
+.portrait label,.portrait strong{z-index:2}
+.about-photo img,.photo-note img{display:block;visibility:visible;opacity:1}

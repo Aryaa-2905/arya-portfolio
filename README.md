@@ -1,15 +1,9 @@
-# Arya Sudhakar Gahine — Portfolio
+# Arya Sudhakar Gahine — Data & AI Engineer Portfolio
 
-A personal portfolio for Arya Sudhakar Gahine, Data & AI Engineer.
+Personal portfolio of Arya Sudhakar Gahine.
 
-## Live portfolio
-https://aryaa-2905.github.io/arya-portfolio/
+**Live website:** https://aryaa-2905.github.io/arya-portfolio/
 
-## About this portfolio
-A responsive single-page portfolio built with HTML, CSS and JavaScript. It introduces Arya, her professional experience, selected projects, technical skills, education, community work and contact links.
+This responsive portfolio introduces Arya's background, experience, projects, technical skills, leadership and contact information. Built with HTML, CSS and JavaScript and deployed using GitHub Pages.
 
-## Run locally
-Download or clone this repository and open `index.html` in a web browser.
-
-## Deployment
-Published with GitHub Pages from the `main` branch and repository root.
+To preview locally, download or clone this repository and open `index.html` in a browser.
